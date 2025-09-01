@@ -1,9 +1,9 @@
-package com.brenddev.estoque_api.repository;
+package com.brenddev.estoqueapi.repository;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
-import com.brenddev.estoque_api.model.Produto;
+import com.brenddev.estoqueapi.model.Produto;
 
 @Repository//@Repository → indica que esta interface é um repositório Spring, responsável por acessar o banco.
 

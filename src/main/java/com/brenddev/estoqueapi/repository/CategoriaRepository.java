@@ -1,8 +1,8 @@
-package com.brenddev.estoque_api.repository;
+package com.brenddev.estoqueapi.repository;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 
-import com.brenddev.estoque_api.model.Categoria;
+import com.brenddev.estoqueapi.model.Categoria;
 
 public interface CategoriaRepository extends JpaRepository<Categoria,Long> {
 

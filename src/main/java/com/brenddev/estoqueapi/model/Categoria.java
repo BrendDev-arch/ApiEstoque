@@ -1,4 +1,4 @@
-package com.brenddev.estoque_api.model;
+package com.brenddev.estoqueapi.model;
 import jakarta.persistence.*;
 import java.util.List;
 
